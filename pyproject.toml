@@ -1,0 +1,14 @@
+[project]
+name = "petroleum-prospect-evaluator"
+version = "0.1.0"
+description = "Interactive petroleum prospect evaluation workbench: Copula Monte Carlo OOIP/OGIP volumetrics, 5-factor petroleum system risk & EMV, Archie/Pickett saturation, and 1D seismic wedge tuning."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26,<3",
+    "pandas>=2.2",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "streamlit>=1.38",
+]
